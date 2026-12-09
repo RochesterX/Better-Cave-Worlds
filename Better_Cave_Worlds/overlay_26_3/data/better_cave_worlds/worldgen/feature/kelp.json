@@ -19,7 +19,10 @@
         "max_inclusive": 24
       },
       "provider": {
-        "id": "minecraft:kelp_plant"
+        "type": "minecraft:simple",
+        "state": {
+          "id": "minecraft:kelp_plant"
+        }
       }
     },
     {

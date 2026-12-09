@@ -16,7 +16,6 @@
       "height": 1,
       "provider": {
         "type": "minecraft:simple",
-        "property": "half",
         "state": {
           "id": "minecraft:tall_seagrass",
           "properties": {
@@ -29,7 +28,6 @@
       "height": 1,
       "provider": {
         "type": "minecraft:simple",
-        "property": "half",
         "state": {
           "id": "minecraft:tall_seagrass",
           "properties": {
